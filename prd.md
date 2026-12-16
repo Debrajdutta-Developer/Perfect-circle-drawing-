@@ -7,9 +7,6 @@ Perfect Circle Drawing Game
 A simple drawing game where users attempt to draw perfect circles on a digital whiteboard and receive scores based on how close their drawings are to a perfect circle.
 
 ### 1.3 Owner Information
-- Owner Name: Debraj Dutta\n- Email: debrajdutta200de@gmail.com
-- Phone: 6295650132
-- Owner Photo: 6090.png\n
 ## 2. Core Features
 ### 2.1 Drawing Interface
 - White digital drawing board
